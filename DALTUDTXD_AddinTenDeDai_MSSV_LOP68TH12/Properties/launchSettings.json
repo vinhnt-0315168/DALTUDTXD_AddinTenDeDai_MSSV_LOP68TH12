@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH12": {
+      "commandName": "Project"
+    },
+    "Profile 1": {
+      "commandName": "Executable",
+      "executablePath": "E:\\Autodesk\\Revit 2025\\Revit.exe"
+    }
+  }
+}
