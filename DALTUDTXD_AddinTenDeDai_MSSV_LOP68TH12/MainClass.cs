@@ -14,7 +14,7 @@ namespace DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH12
             //Add a new ribbon tab
             application.CreateRibbonTab("DALTUDTXD68TH12");
             // Add a new ribbon panel
-            RibbonPanel ribbonPanel = application.CreateRibbonPanel("DALTUDTXD68TH12","NewRibbonPanel");
+            RibbonPanel ribbonPanel = application.CreateRibbonPanel("DALTUDTXD68TH12","chào revit");
 
             // Create a push button to trigger a command add it to the ribbon panel.
             string thisAssemblyPath = Assembly.GetExecutingAssembly().Location;
@@ -31,6 +31,22 @@ namespace DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH12
             Uri uriImage = new Uri(@"E:\vs26\DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH12\DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH12\Assets\Icons\Cut_16px.png");
             BitmapImage largeImage = new BitmapImage(uriImage);
             pushButton.LargeImage = largeImage;
+
+            // Add a new ribbon panel
+            RibbonPanel ribbonPanel1 = application.CreateRibbonPanel("DALTUDTXD68TH12", "thép");
+            //tạo nút button nhập thông số của các cấu kiện thép
+            PushButtonData buttonData_CauKienThep = new PushButtonData("cmddata_caukienthep",
+              "Steels", thisAssemblyPath, "DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH12.ExternarComand.InformationSteels");
+            PushButton pushButton1 = ribbonPanel.AddItem(buttonData_CauKienThep) as PushButton;
+
+            // Optionally, other properties may be assigned to the button
+            // a) tool-tip
+            pushButton.ToolTip = "Say hello to the entire world.";
+
+            // b) large bitmap
+            Uri uriImage1 = new Uri(@"E:\vs26\DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH12\DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH12\Assets\Icons\Cut_16px.png");
+            BitmapImage largeImage1 = new BitmapImage(uriImage);
+            pushButton.LargeImage = largeImage1;
 
             return Result.Succeeded;
         }
